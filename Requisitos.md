@@ -1,0 +1,23 @@
+## Requisitos funcionais
+- o sistema deve permitir o cadastro de novos alunos;
+- o sistema deve permitir a exclusão de alunos;
+- o sistema deve permitir a alteração de dados dos alunos;
+- o sistema deve permitir o cadastro de novos professores;
+- o sistema deve permitir a exclusão de professores;
+- o sistema deve permitir a alteração de dados de professores;
+- o sistema deve permitir o cadastro de novas cadeiras;
+- o sistema deve permitir a exclusão de cadeiras;
+- o sistema deve permitir a alteração de dados das cadeiras;
+- o sistema deve permitir o cadastro de novos cursos;
+- o sistema deve permitir a exclusão de cursos;
+- o sistema deve permitir a alteração de dados dos cursos;
+- o sistema deve permitir o cadastro de novas turmas;
+- o sistema deve permitir a exclusão de turmas;
+- o sistema deve permitir a alteração de dados das turmas;
+- o sistema não pode permitir a matricula de cadeiras que possuem horários conflitantes;
+- o sistema deve delimitar uma quantidade mínima e máxima de cadeiras que um aluno pode cursar;
+- o sistema deve delimitar uma quantidade mínima e máxima de cadeiras que um professor pode ministrar;
+---
+## Requisitos não funcionais
+- o sistema será desenvolvido pela aplicação SQLServer, com a linguagem SQL;
+---
