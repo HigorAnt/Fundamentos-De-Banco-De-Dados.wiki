@@ -1,4 +1,4 @@
-**Requisitos funcionais:**
+## Requisitos funcionais:
 - o sistema deve permitir o cadastro de novos alunos;
 - o sistema deve permitir a exclusão de alunos;
 - o sistema deve permitir a alteração de dados dos alunos;
@@ -18,5 +18,5 @@
 - o sistema deve delimitar uma quantidade mínima e máxima de cadeiras que um aluno pode cursar;
 - o sistema deve delimitar uma quantidade mínima e máxima de cadeiras que um professor pode ministrar;
 ---
-**Requisitos não funcionais:**
+## Requisitos não funcionais:
 - o sistema será desenvolvido no sgbd SQLServer, com a linguagem SQL;
