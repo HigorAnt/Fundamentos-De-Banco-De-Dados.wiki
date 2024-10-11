@@ -1,0 +1,9 @@
+A gestão eficiente de dados do meio acadêmico, como turmas, alunos, cursos, disciplinas (cadeiras) e professores, é essencial para o bom funcionamento de quaisquer instituições educacionais. Em muitos cenários, essa gestão ainda é feita de forma manual, resultando em processos lentos e sucetíveis à falhas que podem impactar diretamente a organização do cronograma estudantil e a alocação de recursos, como professores e cadeiras ofertadas.
+
+Além disso, o crescimento contínuo das instituições de ensino e a diversidade dos cursos oferecidos exigem uma solução automatizada que permita o controle centralizado e otimizado desses dados. Dessa forma, surge a necessidade de sistemas que ofereçam um gerenciamento mais dinâmico, acessível e preciso da vida acadêmica dos estudantes e dos professores.
+
+O sistema, baseado no Sistema Integrado de Gestão de Atividade Acadêmicas (Sigaa), tem como objetivo fornecer uma solução digital para gerenciar a grade curricular dos estudantes e a alocação de professores em suas respectivas turmas. Esse sistema será estruturado a partir de cinco principais entidades: aluno, turma, curso, cadeira (disciplina) e professor, formando um banco de dados relacional que possibilita a integração eficiente desses dados. 
+
+Através desse sistema, será possível realizar a matrícula de alunos em turmas, associar disciplinas a cursos, e vincular professores às disciplinas que ministram. Isso trará uma série de benefícios, como a automatização do controle de carga horária dos estudantes, a verificação dos cursos e disciplinas disponíveis, além da otimização da alocação de professores conforme suas áreas de especialização.
+
+O sistema busca oferecer uma solução simples e intuitiva para auxiliar a administração acadêmica na organização da grade curricular e no gerenciamento das turmas e professores, garantindo que o planejamento seja realizado de forma mais rápida e eficiente.
