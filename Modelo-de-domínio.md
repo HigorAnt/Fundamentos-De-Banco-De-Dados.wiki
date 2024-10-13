@@ -10,3 +10,9 @@
 - um aluno não pode se matricular em cadeiras com horários conflitantes;
 - um professor pode estar associado a várias cadeiras, mas apenas uma associação por cadeira;
 - os campos nome, cpf, data de nascimento e e-mail são de caráter obrigatório para alunos e professores;
+---
+## Modelo entidade-relacionamento
+![Modelo entidade-relacionamento](https://github.com/HigorAnt/Fundamentos-De-Banco-De-Dados/blob/main/img/ModeloEntidadeRelacionamento.png)
+---
+## Modelo lógico
+![Modelo lógico](https://github.com/HigorAnt/Fundamentos-De-Banco-De-Dados/blob/main/img/ModeloLogico.png)
